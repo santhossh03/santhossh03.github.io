@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhosh S | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111827;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    font-size:22px;
+    margin:10px 0;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+    color:#38bdf8;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    background:#38bdf8;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+.fade{
+    opacity:0;
+    transform:translateY(30px);
+    transition:1s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Santhosh</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>Hi, I'm <span>Santhosh S</span></h1>
+
+<p id="typing"></p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<section id="about" class="fade">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+I am a Final Year B.Tech Electronics and Communication Engineering student at
+Sri Manakula Vinayagar Engineering College with a CGPA of 8.89.
+I am passionate about Java, Python, Embedded Systems, IoT, Networking and Artificial Intelligence.
+I enjoy building practical projects and continuously learning new technologies.
+</p>
+</div>
+
+</section>
+
+<section id="education" class="fade">
+
+<h2 class="section-title">Education</h2>
+
+<div class="card">
+<h3>B.Tech - Electronics and Communication Engineering</h3>
+<br>
+<p>Sri Manakula Vinayagar Engineering College</p>
+<p>CGPA : 8.89</p>
+<p>Graduation Year : 2027</p>
+</div>
+
+</section>
+
+<section id="skills" class="fade">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Java</div>
+<div class="skill">Python</div>
+<div class="skill">C</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Embedded Systems</div>
+<div class="skill">IoT</div>
+<div class="skill">Networking</div>
+<div class="skill">Cisco Packet Tracer</div>
+<div class="skill">MATLAB</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="fade">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="project-grid">
+
+<div class="card">
+<h3>Dishwashing Disadvantage to Make Advantage</h3>
+<br>
+<p>Innovative project focused on converting dishwashing challenges into useful solutions.</p>
+</div>
+
+<div class="card">
+<h3>I2C Communication Between Microcontrollers</h3>
+<br>
+<p>Implemented sensor data exchange using I2C protocol.</p>
+</div>
+
+<div class="card">
+<h3>SaaS To-Do List App</h3>
+<br>
+<p>Built using Python and Streamlit with cloud style functionality.</p>
+</div>
+
+<div class="card">
+<h3>BLE vs Wi-Fi Analysis</h3>
+<br>
+<p>Performance comparison for wearable device applications.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="fade">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<p>📧 santhosshselvam@gmail.com</p>
+<br>
+
+<p>📱 8428151941</p>
+<br>
+
+<p>📍 Puducherry, India</p>
+<br>
+
+<p>
+🔗
+<a href="https://www.linkedin.com/in/santhosh005/" target="_blank" style="color:#38bdf8;">
+LinkedIn
+</a>
+</p>
+
+<br>
+
+<p>
+💻
+<a href="https://github.com/santhossh03" target="_blank" style="color:#38bdf8;">
+GitHub
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Santhosh S | Portfolio</p>
+</footer>
+
+<script>
+
+const text =
+"Electronics & Communication Engineering Student | Java Developer | Embedded Systems Enthusiast";
+
+let i = 0;
+
+function typeWriter(){
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typeWriter,50);
+
+}
+
+}
+
+typeWriter();
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".fade").forEach(el => {
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
